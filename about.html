@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>my portfolio</title>
+    <link rel="stylesheet" href="style.css">
+     <link rel="stylesheet" href="https://unpkg.com/boxicons@latest/css/boxicons.min.css">
+</head>
+<body>
+    <header class="header">
+        <a href="#"><img src="./images/logo.png" alt="logo" srcset=""></a>
+        <div class="navMenu" id="navMenu">
+            <i class='bx bx-window-close' onclick="closeMenu()"></i> 
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="portfolio.html">Portfolio</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div> 
+        <i class='bx bx-menu' onclick="openMenu()"></i> 
+    </header>
+
+    <section class="sub-header" id="sub-header">
+        <h1>About <span>Me</span></h1>
+    </section>
+
+    <section class="about" id="about">
+        <div class="about-img">
+            <img src="./images/third.jpg" alt="">
+        </div>
+        <div class="about-text">
+            <h2>About <span>Me</span></h2>
+            <h4><span>I'm a </span>Fashion Designer</h4>
+            <p> I am a lover of being confident in what you're wearing. My love for fashion started when I was 10 years old. I would make dresses for my dolls. I grew up to love everythinag about fashion. I learnt from the best, I love every step of it, every step to make a great piece. I always loev it when I see people rocking the wears they are comfortable in cause it's my style. I became not only someone who rocks dresses with confidencce, I also find in peace in wearing what makes me comfortable. you're not only what you eat, you are also what you wear, so you should only wear dresses that gives a sense of peace, elegance and comfortability.</p>
+            <a href="#" class="btn">Let's Talk</a>
+        </div>
+    </section>
+
+    <section class="others" id="others">
+        <div class="sub-text-title">
+            <h2>why<span> Me?</span></h2>
+        </div>
+        <div class="others-img">
+            <img src="./images/aboutlogo.png" alt="">
+            <span class="circle-spin"></span>
+        </div>
+        <div class="others-text">
+            <h3><span>As</span> a fashion designer and outfit styler</h3>
+            <p>
+                - I'm dedicated to serving outstanding quality styling suitable for various dresses. right from the fabric, the style, and other accessories used so as to bring out the beauty of the outfits.<br>
+                - I understand what each client need is, so I put my creativity in to satisfy them. depending on their niche, and body posture in relation to the event, I'm able to suprise clients with my breathtaking innovation.<br>
+                - I help people plan out thier weekly or occasioanal outfits, so they can style with confidence. this service is common among clients who doesn't have enough time to pick their outfits for the week, or for occasion.<br>
+            </p>
+        </div>
+                <div>
+                    <a href="#" class="btn">Hire Me</a>
+                </div>
+    </section>
+
+    <footer class="footer">
+        <div class="attribution">
+            <p>Slay with <i class="bx bx-heart"></i> Sakinah Luminee</p>
+        </div>
+        <div class="move-up">
+            <a href="#sub-header"><i class="bx bx-up-arrow-alt"></i></a>
+        </div>
+    </footer>
+  
+    <!----JS for toggle menu---->
+    <script>
+        var navMenu = document.getElementById("navMenu");
+        
+        function openMenu() {
+            navMenu.style.right = "0";
+        }
+
+        function closeMenu() {
+            navMenu.style.right = "-200px";
+        }
+    </script>
+</body>
+</html>

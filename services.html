@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>my portfolio</title>
+    <link rel="stylesheet" href="style.css">
+     <link rel="stylesheet" href="https://unpkg.com/boxicons@latest/css/boxicons.min.css">
+</head>
+<body>
+    <header class="header">
+        <a href="#"><img src="./images/logo.png" alt="logo" srcset=""></a>
+        <div class="navMenu" id="navMenu">
+            <i class='bx bx-window-close' onclick="closeMenu()"></i> 
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="portfolio.html">Portfolio</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div> 
+        <i class='bx bx-menu' onclick="openMenu()"></i> 
+    </header>
+
+    <section class="sub-header" id="sub-header">
+        <h1><span>My </span>Services</h1>
+    </section>
+
+ <section class="services" id="services">
+        <div class="text-title">
+            <h2><span>What I </span>Do?</h2>
+        </div>
+        <div class="services-content">
+            <div class="box">
+                <div class="icons">
+                    <i class="bx bx-code"></i>
+                </div>
+                <h3>Minimalist Wears</h3>
+                <p>This is for my lovers of fashion who like to keep it simple without doing much. this makes you confident in what you are wear.</p>
+                <a href="#" class="btn">Start a project</a>
+            </div>
+             <div class="box">
+                <div class="icons">
+                    <i class="bx bx-devices"></i>
+                </div>
+                <h3>Native Wears</h3>
+                <p>this is suitable for he owambe party. we've got many trending creations that you can rock, and eat, without living any crumbs.</p>
+                <a href="#" class="btn">Start a project</a>
+            </div>
+             <div class="box">
+                <div class="icons">
+                    <i class="bx bx-pen"></i>
+                </div>
+                <h3>corporate Wears</h3>
+                <p>my coporate ladies! Dunnies stitches got you. we are available to provide you suitable wears that could well with your various jobs.</p>
+                <a href="#" class="btn">Start a project</a>
+            </div>
+        </div>
+    </section>
+
+     <section class="others" id="others">
+        <div class="sub-text-title">
+            <h2><span>Other</span> Services</h2>
+        </div>
+        <div class="others-img">
+            <img src="./images/1723471295702.jpg" alt="">
+            <span class="circle-spin"></span>
+        </div>
+        <div class="others-text">
+            <h3><span>fashion Design </span>Training</h3>
+            <p>As a fashion designer who has been in the fashion industry for 8 years, I'd be happy and eager to pass my knowledge to people who share my passion. if you want to start a journey of being a certified fashion designer, join my class where you will be learning how to  make female wears. in six month, you will learn the basics of fashion designing, and as time goes on, you will be able to make everday, native and corporate outfits.</p>
+        </div>
+                <div>
+                    <a href="#" class="btn">Enrol Now</a>
+                </div>
+    </section>
+    
+    <footer class="footer">
+        <div class="attribution">
+            <p>Slay with <i class="bx bx-heart"></i> Sakinah Luminee</p>
+        </div>
+        <div class="move-up">
+            <a href="#home"><i class="bx bx-up-arrow-alt"></i></a>
+        </div>
+    </footer>
+    <!----JS for toggle menu---->
+    <script>
+        var navMenu = document.getElementById("navMenu");
+        
+        function openMenu() {
+            navMenu.style.right = "0";
+        }
+
+        function closeMenu() {
+            navMenu.style.right = "-200px";
+        }
+    </script>
+</body>
+</html>
